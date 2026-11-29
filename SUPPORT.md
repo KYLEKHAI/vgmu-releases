@@ -15,7 +15,15 @@
 
 **Q: I can't find a soundtrack. What else can I try?**
 
-- Tap **Internet Archive** under the search box (or **Can't find it? Try the Internet Archive.** below your results) to search soundtrack uploads on the Internet Archive, many of them in lossless FLAC. See [Usage guide: Search](docs/USAGE_GUIDE.md#search).
+- Tap **Internet Archive** under the search box (or **Can't find it? Try the Internet Archive.** below your results) to search soundtrack uploads on the Internet Archive, many of them in lossless FLAC. **Retro** covers older and retro game soundtracks, and **Game rips** finds whole rip sets you can download into your Library with **Download set**. See [Usage guide: Search](docs/USAGE_GUIDE.md#search).
+
+**Q: Can vgmu play game audio files or rip sets I already have?**
+
+- Yes. Local Library and Wi-Fi Transfer import many game formats (ADX, HCA, BRSTM, FSB, WEM, PSF, GSF, SPC, NSF, VGM, tracker modules, MIDI, and more) and .7z or .zip rip sets, which become one album each. vgmu converts them on your phone when they're imported. See [Usage guide: Local Library import](docs/USAGE_GUIDE.md#local-library-import).
+
+**Q: Can I import audio from YouTube?**
+
+- Yes. **Manager → Import from YouTube** turns a video or playlist link into tracks in Local Library or a playlist, on your phone and without signing in. Only import videos you have the right to save. See [Usage guide: Import from YouTube](docs/USAGE_GUIDE.md#import-from-youtube).
 
 **Q: Why don't I see lyrics for a song?**
 

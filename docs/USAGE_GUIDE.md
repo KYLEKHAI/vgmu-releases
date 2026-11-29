@@ -14,6 +14,7 @@ A complete reference for everything vgmu can do.
 - [Library](#library)
 - [Album pages](#album-pages)
 - [iiSU and iiDB](#iisu-and-iidb)
+- [SteamGridDB](#steamgriddb)
 - [Playback](#playback)
 - [Lyrics](#lyrics)
 - [Sound Lab](#sound-lab)
@@ -24,6 +25,7 @@ A complete reference for everything vgmu can do.
 - [Sharing playlists and folders](#sharing-playlists-and-folders)
 - [Transfer Hub](#transfer-hub)
 - [Local Library import](#local-library-import)
+- [Import from YouTube](#import-from-youtube)
 - [Backup & Restore](#backup--restore)
 - [Settings](#settings)
 - [Interface styles](#interface-styles)
@@ -112,6 +114,15 @@ Filter options are populated from whatever the catalog actually offers for your 
 
 **Internet Archive**: the **Main catalog** and **Internet Archive** chips under the search box switch which catalog you search, and **Can't find it? Try the Internet Archive.** below your results does the same. The Internet Archive holds soundtrack uploads from its community, often in lossless FLAC. Its filters are **Sort** (Most downloaded, Recently added, Newest or Oldest releases, Title A–Z), **Year** (by decade), and **Quality** (Any or Lossless FLAC). Archive albums play, save to your Library, download, and share like any other album; each upload is one album, its images fill the gallery, and folders inside it show as discs. Home and Browse stay on the main catalog.
 
+**Retro**: older and retro game soundtracks. Retro albums stream, save, and download like the main catalog. Some only offer their original files; when vgmu can import those, the album opens as a set page (below), and otherwise **Download original files** opens them in your browser.
+
+**Game rips**: an archive of ripped game audio sets, the original files from the game, often in game formats. Search it like the others, with a **Platform** filter. Game rips tracks can't stream: open a set to see its tracks, file count, and size, then tap **Download set** to bring it into your Library.
+
+- **Playback filter**: on Retro and Game rips, **Supported** keeps only what vgmu can play, and **Unsupported** shows the rest with a red badge. Every set can still be downloaded in your browser with **Download original files**.
+- **Download set** checks free space first and asks before using mobile data or downloading more than 300 MB. A banner above the mini-player shows progress and **Stop** while you keep browsing, and a stopped download resumes where it left off. When it finishes, vgmu unpacks the set, converts its tracks on your phone, and adds it as one album under **Albums** in Library, with its tracks in **Offline Library**. **Open in Library** goes straight to it.
+
+Every filter menu lists only what your results contain, and curly quotes typed on iPhone match straight ones.
+
 ## Library
 
 Library is your personal collection. It's organized into a few kinds of entries:
@@ -139,18 +150,25 @@ These three can't be deleted, since they represent live state rather than someth
 - **Pin**: long-press a collection → **Collection options → Pin**, to keep up to 8 favorites at the top of the tab
 - **Delete/Unsave**: long-press → Delete (for playlists/folders) or Unsave (for albums). Deleting a playlist or folder removes only the organizational grouping, never the underlying tracks, your likes, or any downloaded files.
 - **Shared with You**: the **people** button beside the list and grid toggle opens what friends have sent you (see [Sharing playlists and folders](#sharing-playlists-and-folders)). The **Shared** filter chip lists the playlists you've added from them.
-- **Album headers in playlists**: off by default (**Settings → Library**), it groups the tracks in your playlists, Liked Tracks, and Offline Library under a header for each album, with Other Tracks last. Chips choose which details the headers show (Artist, Publisher, Year, and Platforms; the album title always shows). Under Title sort the albums run A to Z, and playing keeps that grouped order.
+- **Album headers in playlists**: off by default (**Settings → Library**), it groups the tracks in your playlists and Liked Tracks under a header for each album, with Other Tracks last. Chips choose which details the headers show (Artist, Publisher, Year, and Platforms; the album title always shows). Under Title sort the albums run A to Z, and playing keeps that grouped order.
+- **Album headers in Local and Offline Library**: on by default (**Settings → Library**), it groups Local Library and Offline Library under a header for each rip set or album, and every other local file under the folder it's in. It works on its own, whatever the playlist setting is.
 - **Go to album**: in a playlist, Liked Tracks, Offline Library, or another Library collection, a track from the online catalog can open its album with that track highlighted: **Go to album** in its ⋯ menu (Console and PictoChat) or its disc icon (Clean).
 - **Hide items already in a folder**: on by default (**Settings → Library**), it removes albums and playlists from the main Library list once they belong to a folder, so they only show up inside that folder.
 
 ### Editing playlists and folders
 
-Open a playlist or folder and tap **Edit** to change its name, description, and cover photo, or to delete it. Renaming to a name already used by another playlist or folder isn't allowed. Tap a custom cover on its page to see it full size, then hold it to save it to Photos or Files; this also works for Liked, Offline, and Local Library.
+Open a playlist or folder and tap **Edit** to change its name, description, and cover photo, or to delete it. Tracks are one step further in, under **Edit tracks** in the Tracks section, so Edit opens right away however long the list is. Renaming to a name already used by another playlist or folder isn't allowed. Tap a custom cover on its page to see it full size, then hold it to save it to Photos or Files; this also works for Liked, Offline, and Local Library.
 
 - **Playlists**: tap **Add tracks** inside the editor to search your library and select tracks to add. To take one track out, open its menu inside the playlist and choose **Remove from playlist** (Console and PictoChat). In the playlist and folder pickers, anything that already holds the track says **Already added** and has a **Remove** button.
 - **Folders**: tap **Add items** inside the editor to open the same searchable, filterable, A-Z-sectioned picker used at creation time, and choose which albums and playlists belong to the folder. A track kept directly in a folder has **Remove from folder** in its menu.
 
+- **Edit tracks**: reorder with the up and down controls and take tracks out with the remove button, in playlists, Liked Tracks, Offline Library, and Local Library. Each change shows a notice and waits for **Save**, which applies it (unliking, deleting the download, or removing the imported track).
+
 Closing an editor with unsaved changes asks whether to keep editing or discard them. Nothing is saved until you tap **Save**.
+
+### Editing a track
+
+**Edit details** in a track's ⋯ menu (in Clean, also the pencil on Now Playing) changes any Library track's title and artist, or gives it its own cover. The pencil fills in for a track you've edited, and **Reset to original** brings back the source's name and cover. The new name shows right away, even on the playing track, and lyrics are looked up by the new name first, then the original.
 
 ## Album pages
 
@@ -162,6 +180,8 @@ Every album page offers:
 - Per-track rows, each with its own **play**, **like**, **add to queue**, **add to playlist**, **add to folder**, and **download** actions
 - A **track search** that filters the list. While a search is active, playback follows it: tapping a track, or **Play album**, plays just the matching tracks, and Next Up holds those results instead of the whole album. The same applies to playlist and folder pages.
 - A gallery of alternate cover art, when the catalog provides more than one image. With an iiDB key saved, the gallery can also add the game's own artwork (see [iiSU and iiDB](#iisu-and-iidb)).
+
+**Album artwork**: the gallery always starts with **Current artwork**. For a saved or downloaded album, tap its cover on the Library page to add a photo, change it, or **Reset to default**, or set any gallery image as the cover. Custom playlists work the same way and can find game artwork by the playlist's name. Crops can zoom out to fit a whole wide image.
 
 **The artwork card**: tap the cover to open the gallery, then tap any image to open it in a card. Use the arrows or swipe the image to flip through the gallery, and the round buttons to save it to Photos, share it, or (for an album in your Library) set it as the album artwork. vgmu asks before replacing the cover. Saved and shared images are named after the album or game and the image's number, like `Okami - 3.jpg`. Tap the image in the card to see it full screen: pinch or double-tap to zoom, drag to look around, and swipe sideways at normal size for the next image. The title and buttons fade after a few seconds; a tap brings them back. Pressing and holding an image in the gallery still opens the same choices as a menu.
 - An "album information" panel with additional metadata
@@ -179,6 +199,15 @@ iiDB is a community game database. With your own free iiDB key, vgmu can add a g
 - **Rescan album** runs the match again.
 - **Theater:** artwork found this way joins that album's [Theater](#theater) slideshow until you close vgmu.
 - **Privacy:** nothing is sent to iiDB until you tap. Then vgmu sends the album's title, platform, and year. Game artwork belongs to its publishers and artists.
+
+## SteamGridDB
+
+[SteamGridDB](https://www.steamgriddb.com) is a community artwork site. With your own free SteamGridDB API key, the gallery can find a game's grids, logos, and icons there too (heroes with **Large artwork** on).
+
+- **Get a key:** sign in at steamgriddb.com and create an API key in your profile's preferences.
+- **Save it:** paste it under **Settings → Game Artwork**, next to iiDB. You can save either key, or both.
+- **Find game artwork:** in an album's gallery, switch between **iiDB** and **SteamGridDB** to compare their results, pick a different game, or search by name. **View all artwork on SteamGridDB** opens the game's page.
+- **Privacy:** nothing is sent until you tap. Then vgmu sends a game name taken from the album's title, or the name you type, with your key. Images load without the key. Artwork belongs to its creators and rights holders.
 
 ## Playback
 
@@ -276,14 +305,14 @@ Tap the **heart icon** on any track row or in the full player to like it. Liking
 
 ## Manager
 
-The **Manager** tab holds the tools that look after your music, as four tiles:
+The **Manager** tab holds the tools that look after your music: **Import from YouTube** (see [Import from YouTube](#import-from-youtube)), then four tiles:
 
 - **Sound Lab**: speed, pitch, reverb, and the equalizer (see [Sound Lab](#sound-lab))
 - **Transfer Hub**: move music to and from a computer (see [Transfer Hub](#transfer-hub))
 - **Backup**: save or restore your Library (see [Backup & Restore](#backup--restore))
 - **Downloads**: the download queue and history (see [Downloads](#downloads)). The tile shows a count while downloads are in progress.
 
-Manager's tab icon shows a live badge count of active, pending, and in-progress downloads.
+Manager's tab icon shows a live badge count of active, pending, and in-progress downloads, plus running set downloads and YouTube videos still to import.
 
 The **bell** in Manager's header opens the **Inbox**: an available update with its release notes, announcements about vgmu, and failed downloads, each with how long ago it arrived; some announcements carry a picture. While something there is new, a dot sits on the **Manager** tab and the bell rings (it stays still with Reduce motion); opening the Inbox clears them. Pull down or tap **Refresh** to check for an update and new announcements right away, and tap the **X** on an announcement to dismiss it. A tip about using vgmu sits at the bottom; **Next tip** shows another.
 
@@ -320,6 +349,10 @@ You can pause and resume the active download, or cancel just the current track v
 
 Finished downloads appear in a "Completed" section. Tap a batch to see its tracks, then play one or check its format, size, and when it finished. Tap **Done** to acknowledge them, after which they move into a **Download History** you can review later. You control how long history entries stick around in **Settings → Downloads → History retention**. Every file is checksum-verified before it's counted as successfully saved.
 
+### Sets and YouTube imports
+
+Set downloads and YouTube imports show under **Active** while they run and **Completed** once they finish, and a link at the top of Downloads opens the set or the YouTube import. Finished sets stay listed after you restart vgmu.
+
 ### Removing downloads
 
 In **Offline Library**, the trash button in the action row removes every downloaded file at once. vgmu asks first, telling you how many tracks and how much space it frees. The tracks stay in your Library, playlists, and likes; they just stream again instead of playing offline. To remove one track, use its delete action in Offline Library.
@@ -344,7 +377,7 @@ Send a playlist or a whole folder to a friend. Only the list of tracks travels, 
 
 1. Tap **Start**. vgmu shows an address and a four-digit code.
 2. On a computer on the same Wi-Fi, open the address in a web browser and enter the code.
-3. **Send to your phone**: drop music files or whole folders onto the page, or use **Choose files** / **Choose a folder**. MP3, FLAC, M4A, and Ogg files go into **Library → Local Library** under "Wi-Fi Transfer", with their tags and covers.
+3. **Send to your phone**: drop music files or whole folders onto the page, or use **Choose files** / **Choose a folder**. Music files, game audio files, and .7z or .zip rip sets go into **Library → Local Library** under "Wi-Fi Transfer", with their tags and covers; each rip set becomes one album. A file vgmu can't read is listed in the log with the reason.
 4. **Get from your phone**: every downloaded album and playlist is listed. Use **Download all**, open one to download single tracks, or tick tracks for **Download selected**. With **Save as one .zip** ticked, you get one download that opens into a folder named after the album or playlist; untick it for separate files.
 
 You can keep using vgmu while Wi-Fi Transfer runs: a banner above the mini-player shows the code and has **Stop**. The screen stays on, and transfer stops when you leave vgmu. Ten wrong codes stop it, and you start again for a new code. Some school, office, and hotel networks keep devices from reaching each other; if the page won't load, try a home network or your phone's hotspot.
@@ -363,7 +396,27 @@ You can keep using vgmu while Wi-Fi Transfer runs: a banner above the mini-playe
 
 Beyond downloading from the catalog, you can import audio files already on your device. Imported tracks appear in **Library → Local Library**, separate from catalog downloads. Enable **Settings → Library → Scan nested folders** if your music is organized into subfolders.
 
-Use **Refresh** on an imported path to pick up new files. Refresh keeps working after vgmu is closed and reopened. On iPhone, folders added before version 1.0.7 need to be added again once with **Add path**; your imported tracks stay.
+Use **Refresh** on an imported path to pick up new files. Refresh keeps working after vgmu is closed and reopened, and tells you when it found files but couldn't import any. On iPhone, folders added before version 1.0.7 need to be added again once with **Add path**; your imported tracks stay.
+
+**What it reads**: MP3, FLAC, M4A, Ogg, AAC, Opus, M4B, ALAC (saved as FLAC), and tri-Ace .laac, plus many game formats: streams and banks such as ADX, HCA, ACB/AWB, BRSTM, BCSTM, BFSTM, FSB, WEM, AT9, XMA, and NUS3AUDIO, PSF and PSF2, GSF, SPC, GBS, NSF, VGM/VGZ, MOD/XM/IT/S3M and AHX tracker modules, MIDI, and .txtp. vgmu converts game audio once, on your phone, when it's imported, so it plays like any other track; a bank with several songs becomes one track per song, grouped under the file's name. Formats that need companion files (like miniPSF libraries) need them in the same folder or set. Ogg files on iPhone are converted to M4A so they play.
+
+**Rip sets**: a .7z or .zip set in an imported folder becomes one album. vgmu reads the game, year, and platform from the set's name, follows its playlists for track order, turns subfolders into discs, and uses a cover from the set, or the game's iiDB cover with an iiDB key saved. Sets show under **Albums** in Library, and each set is only unpacked once.
+
+**Finding things**: Local Library groups tracks under a header for each set and each folder (turn it off with **Album headers in Local and Offline Library**). Tap imported paths, or their chips, to show only what came from them; pick several at once, and **Reset filters** clears them. **Remove from Local Library** in a track's ⋯ menu removes one track.
+
+## Import from YouTube
+
+**Manager → Import from YouTube** turns a YouTube video or playlist link into tracks in your Library. Everything runs on your phone, without signing in.
+
+1. Paste a video or playlist link and tap **Preview**. For a playlist, pick the videos you want (**Select all** and **Clear selection** help); each shows its channel, upload date, and views.
+2. Choose an **Audio format**: **Original audio** keeps YouTube's stream without re-encoding it, while **M4A (AAC)**, **MP3**, **FLAC**, and **WAV** convert it.
+3. Choose where the tracks go: **Local Library only**, a new playlist, or an existing playlist.
+4. Edit each track's title, artist, description, and cover (the video thumbnail, a photo, or none). Crops can zoom out to fit the whole thumbnail. A new playlist gets the playlist's thumbnail as its cover unless you pick another.
+5. Videos you've already imported are grouped under **Duplicates found**: choose **Keep all**, **Replace all**, or per video.
+
+A banner above the mini-player shows the current track and progress while you keep using vgmu. **Cancel this track** skips the one in progress, **Cancel remaining** stops the rest, and **Retry failed** tries again, in another format if you like. An unfinished import can be resumed.
+
+Imported tracks live in **Local Library** under a **YouTube** source: tap its chip to show only them, and the trash button on its row under Imported paths removes every YouTube import. Only import videos you have the right to save; YouTube's terms apply.
 
 ## Backup & Restore
 
@@ -390,11 +443,11 @@ Reached from the settings button on any screen.
 | **Now Playing**           | The Now Playing background and its [Theater](#theater) options (Console and PictoChat), **Cover and controls** (Always show or Fade away), and Player cards in landscape |
 | **Lyrics**                | Find lyrics, unsynced scrolling, lyrics color, and what lyrics do when the controls fade: Fade too, Keep showing, Full screen, Cinematic, or Freestyle. See [Lyrics](#lyrics) |
 | **Controls (Android)**    | Bind controller buttons, including L3, R3, and Home, to tab switching, playback, Open Now Playing, Open Settings, and Open playback queue |
-| **Library**               | Hide items already in a folder, Album headers in playlists, playlist artwork for missing or all track art, Apply playlist track edits globally, Scan nested folders for Local Library imports, and Always ask before saving |
+| **Library**               | Hide items already in a folder, Album headers in playlists, Album headers in Local and Offline Library, playlist artwork for missing or all track art, Apply playlist track edits globally, Scan nested folders for Local Library imports, and Always ask before saving |
 | **Downloads**             | Download Quality (Best Available, FLAC Only, M4A/AAC, MP3, or OGG), Always ask before downloading files, and History retention for finished downloads |
 | **Storage**               | Breakdown of space used: downloaded tracks, local imports, artwork, the online artwork cache, backups and temporary files, and total. **Clear online artwork cache** frees cached online covers, which download again when shown. On iPhone, **Maximum artwork storage** limits that cache, from 100 MB to 5 GB (500 MB by default), and the oldest covers go the next time you leave the app |
 | **Discord Rich Presence** | See [Discord Rich Presence](#discord-rich-presence) below                                                                                                                                                         |
-| **Game Artwork**          | Save your own free iiDB key so an album's gallery can find its game's box art, icons, and banners |
+| **Game Artwork**          | Save your own free iiDB and SteamGridDB keys so an album's gallery can find its game's box art, grids, logos, icons, and banners, and turn on Large artwork |
 | **Help**                  | Quick in-app usage reference                                                                                                                                                                                      |
 | **About**                 | App version, credits, and links to the vgmu website, releases page, Discord, YouTube, TikTok, Instagram, and Ko-fi                                                                                                                                             |
 | **Legal & Safety**        | Links to the Privacy Policy, EULA, and License                                                                                                                                                                    |

@@ -1,8 +1,8 @@
 # vgmu Binary End-User License Agreement
 
-**Version:** 2.0.2
-**Effective date:** 2026-11-23
-**Applies to:** vgmu 2.0.2 binary releases
+**Version:** 2.1.0
+**Effective date:** 2026-11-29
+**Applies to:** vgmu 2.1.0 binary releases
 
 This is a concise, plain-language license for the vgmu application (the “Software”). It is an owner-authored preventive notice, not legal advice, and it does not remove rights that cannot lawfully be limited.
 
@@ -16,7 +16,7 @@ You may not sell, rent, sublicense, redistribute, repackage, modify, or reverse 
 
 vgmu is a fan-made media player. The Developer does not operate or host a third-party music catalog, does not own third-party audio, artwork, or metadata, and is not affiliated with or endorsed by any third-party source, game publisher, composer, label, or platform.
 
-The Software may request catalog metadata, artwork, audio, and lyrics directly from third-party endpoints. It may also save user-selected audio and artwork in app-managed local storage for offline use. You are responsible for ensuring that your access to and use of third-party content is lawful and complies with the applicable third-party terms. The Developer does not grant rights to third-party content.
+The Software may request catalog metadata, artwork, audio, and lyrics directly from third-party endpoints. It may also save user-selected audio and artwork in app-managed local storage for offline use. You are responsible for ensuring that your access to and use of third-party content is lawful and complies with the applicable third-party terms. The Developer does not grant rights to third-party content. Import from YouTube and Download set save audio from links and sets you choose; you are responsible for having the right to save that content and for following YouTube's and each source's terms.
 
 Third-party services may be unavailable, change their behavior, restrict access, or apply their own terms and privacy practices. The Developer does not control those services.
 

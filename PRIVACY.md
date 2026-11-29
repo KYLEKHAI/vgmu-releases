@@ -1,8 +1,8 @@
 # vgmu Privacy Policy
 
-**Version:** 2.0.2
-**Effective date:** 2026-11-23
-**Applies to:** vgmu 2.0.2 personal-use binary releases
+**Version:** 2.1.0
+**Effective date:** 2026-11-29
+**Applies to:** vgmu 2.1.0 personal-use binary releases
 
 This policy describes the current vgmu application (the “App”) in plain language. It is an owner-authored privacy notice from vgmu Developer, not legal advice. Privacy questions can be sent to [vgmu.dev@gmail.com](mailto:vgmu.dev@gmail.com), through the [feedback form](https://vgmu.app/feedback/), or by [opening an issue](../../issues/new?template=feedback.md).
 
@@ -17,9 +17,10 @@ Depending on the features you use, vgmu stores locally:
 - Settings such as appearance, accent, language, screen orientation and zoom, controller button bindings, preferred format, refresh, download-history, and playback preferences.
 - Catalog and library metadata, likes, playlists, folders, playback queue, download queue, and download history.
 - Cached artwork, user-selected playlist artwork, saved audio, and local-library file references or imported audio.
+- Game audio, rip sets, and YouTube imports converted on the device, with their source links, the channel, upload date, and view count of imported videos, and import and set-download history. A copy of the Game rips catalog's public set index is cached for searching.
 - A small diagnostic log of app sessions, errors, and connection failures, which never contains passwords or tokens. vgmu does not send it anywhere; it stays on the device until the App is removed.
 - If you enable Discord Rich Presence, in secure device storage: a Discord sign-in (iPhone, official connection), a note that the official connection is on (Android), or a Discord account token (manual-token connection).
-- If you save an iiDB API key for game artwork, that key, in secure device storage.
+- If you save an iiDB or SteamGridDB API key for game artwork, that key, in secure device storage.
 - The latest release notes and vgmu announcements from the daily update check, and which Inbox notices you have already seen.
 
 The App does not send this local library data to a vgmu account or vgmu-operated cloud service.
@@ -30,9 +31,15 @@ When you use online catalog features, the selected third-party source may receiv
 
 When you choose Internet Archive in Search, the search text and filters, and the items you open, play, or download, are requested directly from the Internet Archive (archive.org), along with their artwork and audio files. The Internet Archive handles those requests under its own privacy policy.
 
+When you choose Retro or Game rips in Search, the search text and filters, and the albums or sets you open, play, or download, are requested directly from those third-party archives. Game rips keeps a copy of its archive's public set index on the device and checks it for changes at most once a day. Download set fetches the set's archive file only when you tap it; vgmu unpacks and converts it on the device.
+
+Game audio files and rip sets you import from folders or Wi-Fi Transfer are read and converted on the device. Nothing about them is sent anywhere, except an optional iiDB cover lookup described below.
+
+When you use Import from YouTube (Manager), the link you paste is resolved on the device by an extractor built into the App: the video or playlist page, its details (title, channel, description, upload date, view count), thumbnails, and audio streams are requested directly from YouTube and Google's video servers, and the audio is converted on the device. vgmu does not sign in to YouTube and sends nothing from your library. YouTube and Google handle those requests under their own terms and [privacy policy](https://policies.google.com/privacy).
+
 When Find lyrics is on (Settings → Lyrics; on by default), vgmu looks up lyrics for each track as it starts playing by sending a search to LRCLIB (lrclib.net), a free community lyrics database. The search includes the track title and, when known, its album and artist, and the response is matched against the track length. This applies to every track you play, including tracks imported from your own files. Requests carry a vgmu user agent and ordinary network information such as an IP address and timestamp. Lyrics found are kept in memory only while vgmu is open and are not saved. Turning Find lyrics off stops every request to LRCLIB. LRCLIB’s own terms and privacy practices apply to that processing.
 
-If you save your own iiDB API key (Settings → Game Artwork; off until you do), tapping Find game artwork in an album's gallery sends the album's title and, when known, its platform and year, or a game name you type, to iiDB (iidb.iisu.network), a community game database, together with your key. The covers it returns are loaded from iiDB's asset host (assets.iisu.network). Nothing is sent to iiDB until you tap, the key is sent only to iiDB, and Remove key deletes it from the device. iiDB's own terms and privacy practices apply to that processing.
+Game Artwork validates and stores your own optional iiDB or SteamGridDB key. A gallery lookup sends a game name derived from the album title, or a name you type, directly to the selected provider. Image requests go to its asset host without the key. Local Library and Wi-Fi rip-set imports can ask iiDB for missing covers. Game rips catalog downloads use manual lookup. Remove key deletes that provider’s key on this device. SteamGridDB handles requests under its [privacy policy](https://www.steamgriddb.com/privacy).
 
 Once a day, vgmu checks its public releases page on GitHub for a newer version and reads a short announcements file for Manager → Inbox. These requests go to GitHub (api.github.com and raw.githubusercontent.com), include nothing from your library, and carry ordinary network information such as an IP address and timestamp.
 

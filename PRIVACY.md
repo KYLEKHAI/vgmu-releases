@@ -1,7 +1,7 @@
 # vgmu Privacy Policy
 
 **Version:** 2.1.0
-**Effective date:** 2026-11-29
+**Effective date:** 2026-11-30
 **Applies to:** vgmu 2.1.0 personal-use binary releases
 
 This policy describes the current vgmu application (the “App”) in plain language. It is an owner-authored privacy notice from vgmu Developer, not legal advice. Privacy questions can be sent to [vgmu.dev@gmail.com](mailto:vgmu.dev@gmail.com), through the [feedback form](https://vgmu.app/feedback/), or by [opening an issue](../../issues/new?template=feedback.md).

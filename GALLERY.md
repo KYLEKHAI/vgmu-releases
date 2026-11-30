@@ -2,11 +2,11 @@
 
 # vgmu Gallery
 
-A screen-by-screen tour of vgmu 2.0 in all three interfaces: <b>Console</b>, <b>PictoChat</b>, and <b>Clean</b>. The screens show a range of games, accent colors, and both light and dark appearance.
+A screen-by-screen tour of vgmu 2.1 in all three interfaces: <b>Console</b>, <b>PictoChat</b>, and <b>Clean</b>. The screens show a range of games, accent colors, and both light and dark appearance.
 
 **[Start here](#start-here) · [Console](#console--home) · [PictoChat](#pictochat--home) · [Clean](#clean--home-and-library) · [Everywhere](#everywhere--albums-and-library-tools) · [Stats](#everywhere--listening-stats) · [Sound Lab](#everywhere--sound-lab) · [Manager](#everywhere--manager-and-transfer-hub) · [Sharing](#everywhere--sharing)**
 
-**Updates: [1.5](#updates--new-in-15) · [2.0](#updates--new-in-20) · [2.0 Theater](#updates--20-theater) · [2.0 Lyrics](#updates--20-lyrics) · [2.0 Internet Archive](#updates--20-internet-archive-and-game-artwork) · [2.0 Inbox](#updates--20-inbox-and-shortcuts) · [2.0.2](#updates--new-in-202)**
+**Updates: [1.5](#updates--new-in-15) · [2.0](#updates--new-in-20) · [2.0 Theater](#updates--20-theater) · [2.0 Lyrics](#updates--20-lyrics) · [2.0 Internet Archive](#updates--20-internet-archive-and-game-artwork) · [2.0 Inbox](#updates--20-inbox-and-shortcuts) · [2.0.2](#updates--new-in-202) · [2.1](#updates--new-in-21)**
 
 </div>
 
@@ -1639,6 +1639,82 @@ A screen-by-screen tour of vgmu 2.0 in all three interfaces: <b>Console</b>, <b>
 </td>
 <td align="center" width="280"></td>
 <td align="center" width="280"></td>
+</tr></table>
+</div>
+
+<div align="right"><a href="#vgmu-gallery">↑ back to top</a></div>
+
+---
+
+## Updates · New in 2.1
+
+<div align="center"><b>New in 2.1: import from YouTube, dozens of game audio formats and rip sets, Retro and Game rips in Search, track and album artwork editing, and SteamGridDB artwork.</b></div>
+
+<div align="center">
+<table><tr>
+<td align="center" width="280">
+<img src="assets/screenshots/console-youtube-import-playlist.jpg" width="240"><br>
+<sub><b>Figure 255: Import from YouTube</b><br>Paste a video or playlist link in Manager and vgmu lists the videos. Pick the ones you want, and the pencil edits a video's title, artist, description, and cover first.</sub>
+</td>
+<td align="center" width="280">
+<img src="assets/screenshots/console-youtube-import-format.jpg" width="240"><br>
+<sub><b>Figure 256: Format and destination</b><br>Keep the original audio or convert to M4A, MP3, FLAC, or WAV, then send the tracks to Local Library, a new playlist, or one you already have.</sub>
+</td>
+<td align="center" width="280">
+<img src="assets/screenshots/console-game-audio-bank.jpg" width="240"><br>
+<sub><b>Figure 257: Game audio formats</b><br>Local Library and Wi-Fi Transfer import game formats like ADX, DSP, BCWAV, FSB, and sound banks. Every song in a bank becomes its own track.</sub>
+</td>
+</tr></table>
+</div>
+
+<div align="center">
+<table><tr>
+<td align="center" width="280">
+<img src="assets/screenshots/console-local-library-paths.jpg" width="240"><br>
+<sub><b>Figure 258: Local Library, organized</b><br>Tracks group under a header for each folder, rip set, and YouTube. Tap several imported paths to filter by all of them at once.</sub>
+</td>
+<td align="center" width="280">
+<img src="assets/screenshots/console-edit-track-details.jpg" width="240"><br>
+<sub><b>Figure 259: Edit any track</b><br>Edit details in a track's ⋯ menu renames it and gives it its own cover. Reset to original undoes it.</sub>
+</td>
+<td align="center" width="280">
+<img src="assets/screenshots/console-retro-platform-filter.jpg" width="240"><br>
+<sub><b>Figure 260: Retro in Search</b><br>Retro streams and downloads older game soundtracks. The Platform filter lists only the platforms the results contain.</sub>
+</td>
+</tr></table>
+</div>
+
+<div align="center">
+<table><tr>
+<td align="center" width="280">
+<img src="assets/screenshots/console-retro-now-playing.jpg" width="240"><br>
+<sub><b>Figure 261: Playing a Retro album</b><br>Retro albums play like any other, here Sonic the Hedgehog 2 on the Game Gear.</sub>
+</td>
+<td align="center" width="280">
+<img src="assets/screenshots/console-game-rips-results.jpg" width="240"><br>
+<sub><b>Figure 262: Game rips in Search</b><br>Game rips finds whole rip sets with each set's platform, year, and size. Sets vgmu can't play yet are marked, and the Playback filter hides them.</sub>
+</td>
+<td align="center" width="280">
+<img src="assets/screenshots/console-game-rips-set-page.jpg" width="240"><br>
+<sub><b>Figure 263: A rip set's page</b><br>Each set shows its tracks, file count, and size, here Okami on the PS2.</sub>
+</td>
+</tr></table>
+</div>
+
+<div align="center">
+<table><tr>
+<td align="center" width="280">
+<img src="assets/screenshots/console-game-rips-download-set.jpg" width="240"><br>
+<sub><b>Figure 264: Download set</b><br>Download set brings the whole set into your Library as one album. It checks free space, asks before big or mobile-data downloads, and shows its progress.</sub>
+</td>
+<td align="center" width="280">
+<img src="assets/screenshots/console-steamgriddb-gallery.jpg" width="240"><br>
+<sub><b>Figure 265: SteamGridDB artwork</b><br>Connect your own SteamGridDB key in Settings → Game Artwork to find grids, logos, and heroes next to iiDB, and switch between them in the gallery.</sub>
+</td>
+<td align="center" width="280">
+<img src="assets/screenshots/console-crop-artwork.jpg" width="240"><br>
+<sub><b>Figure 266: Crop before setting</b><br>Set as artwork opens the crop first, and you can change, add, or reset any saved album's cover from its gallery.</sub>
+</td>
 </tr></table>
 </div>
 

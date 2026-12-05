@@ -160,7 +160,7 @@ These three can't be deleted, since they represent live state rather than someth
 Open a playlist or folder and tap **Edit** to change its name, description, and cover photo, or to delete it. Tracks are one step further in, under **Edit tracks** in the Tracks section, so Edit opens right away however long the list is. Renaming to a name already used by another playlist or folder isn't allowed. Tap a custom cover on its page to see it full size, then hold it to save it to Photos or Files; this also works for Liked, Offline, and Local Library.
 
 - **Playlists**: tap **Add tracks** inside the editor to search your library and select tracks to add. To take one track out, open its menu inside the playlist and choose **Remove from playlist** (Console and PictoChat). In the playlist and folder pickers, anything that already holds the track says **Already added** and has a **Remove** button.
-- **Folders**: tap **Add items** inside the editor to open the same searchable, filterable, A-Z-sectioned picker used at creation time, and choose which albums and playlists belong to the folder. A track kept directly in a folder has **Remove from folder** in its menu.
+- **Folders**: tap **Add items** inside the editor to open the same searchable, filterable, A-Z-sectioned picker used at creation time, and choose which albums and playlists belong to the folder. The **Tracks** chip lists your Library tracks so you can add single tracks too. A track kept directly in a folder has **Remove from folder** in its menu.
 
 - **Edit tracks**: reorder with the up and down controls and take tracks out with the remove button, in playlists, Liked Tracks, Offline Library, and Local Library. Each change shows a notice and waits for **Save**, which applies it (unliking, deleting the download, or removing the imported track).
 
@@ -217,7 +217,7 @@ The mini-player (bottom of screen) gives you play/pause, previous/next, and a co
 
 - Large artwork with swipeable transitions between tracks
 - A full seek bar
-- **Like** (heart): a quick tap likes the track; **press and hold** the heart to add the current track to a playlist instead (the heart pulses to confirm), then pick an existing playlist or create a new one
+- **Like** (heart): a quick tap likes the track; **press and hold** the heart to add the current track to a playlist instead (the heart pulses to confirm), then pick an existing playlist, a folder (listed under the playlists), or create a new one
 - **Shuffle** toggle
 - **Repeat**, which cycles Off → Repeat All → Repeat One (a small "1" badge shows when repeat-one is active)
 - **Queue** button, opening the full queue view
@@ -414,7 +414,7 @@ Use **Refresh** on an imported path to pick up new files. Refresh keeps working 
 4. Edit each track's title, artist, description, and cover (the video thumbnail, a photo, or none). Crops can zoom out to fit the whole thumbnail. A new playlist gets the playlist's thumbnail as its cover unless you pick another.
 5. Videos you've already imported are grouped under **Duplicates found**: choose **Keep all**, **Replace all**, or per video.
 
-A banner above the mini-player shows the current track and progress while you keep using vgmu. **Cancel this track** skips the one in progress, **Cancel remaining** stops the rest, and **Retry failed** tries again, in another format if you like. An unfinished import can be resumed.
+A banner above the mini-player shows the current track and progress while you keep using vgmu. **Cancel this track** skips the one in progress, **Cancel remaining** stops the rest. A failed video shows why it failed on its row and under **Needs Attention** in **Manager → Downloads**, and **Retry failed** tries again, in another format if you like. An unfinished import can be resumed.
 
 Imported tracks live in **Local Library** under a **YouTube** source: tap its chip to show only them, and the trash button on its row under Imported paths removes every YouTube import. Only import videos you have the right to save; YouTube's terms apply.
 

@@ -1,6 +1,14 @@
 {
   "messages": [
     {
+      "id": "v3-0-0-teaser",
+      "title": "Sneak peek: vgmu 3.0 is in the works",
+      "body": "vgmu is getting more social: 3.0 is set to bring a user profile and a Friends list, plus 24/7 radio, new interfaces, and more. Social features are optional, so you never have to sign up to keep using vgmu.",
+      "image": "https://raw.githubusercontent.com/KYLEKHAI/vgmu-releases/main/assets/news-3-0-teaser-photo.jpg",
+      "date": "2026-12-08",
+      "dismissible": false
+    },
+    {
       "id": "v2-1-2-release",
       "title": "vgmu 2.1.2: Smarter search and cover re-crops",
       "body": "Search ignores accents and symbols, symbol-named albums open, and tapping a custom cover crops again from the whole photo.",

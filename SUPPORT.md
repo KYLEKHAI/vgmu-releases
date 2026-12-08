@@ -27,7 +27,7 @@
 
 **Q: Why don't I see lyrics for a song?**
 
-- Most game music is instrumental, so many tracks have none. vgmu only shows lyrics it's confident belong to the track, from the free LRCLIB community database. Check that **Settings → Lyrics → Find lyrics** is on and you're online, and turn on **Unsynced lyrics** to also see lyrics without timing. See [Usage guide: Lyrics](docs/USAGE_GUIDE.md#lyrics)
+- Most game music is instrumental, so many tracks have none. vgmu only shows lyrics it's confident belong to the track, from the free LRCLIB community database. Check that you're online, and turn on **Unsynced lyrics** to also see lyrics without timing. See [Usage guide: Lyrics](docs/USAGE_GUIDE.md#lyrics)
 
 **Q: Can I type with a controller?**
 

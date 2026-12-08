@@ -1,8 +1,8 @@
 # vgmu Privacy Policy
 
-**Version:** 2.1.1
-**Effective date:** 2026-12-05
-**Applies to:** vgmu 2.1.1 personal-use binary releases
+**Version:** 2.1.2
+**Effective date:** 2026-12-08
+**Applies to:** vgmu 2.1.2 personal-use binary releases
 
 This policy describes the current vgmu application (the “App”) in plain language. It is an owner-authored privacy notice from vgmu Developer, not legal advice. Privacy questions can be sent to [vgmu.dev@gmail.com](mailto:vgmu.dev@gmail.com), through the [feedback form](https://vgmu.app/feedback/), or by [opening an issue](../../issues/new?template=feedback.md).
 
@@ -37,7 +37,7 @@ Game audio files and rip sets you import from folders or Wi-Fi Transfer are read
 
 When you use Import from YouTube (Manager), the link you paste is resolved on the device by an extractor built into the App: the video or playlist page, its details (title, channel, description, upload date, view count), thumbnails, and audio streams are requested directly from YouTube and Google's video servers, and the audio is converted on the device. vgmu does not sign in to YouTube and sends nothing from your library. YouTube and Google handle those requests under their own terms and [privacy policy](https://policies.google.com/privacy).
 
-When Find lyrics is on (Settings → Lyrics; on by default), vgmu looks up lyrics for each track as it starts playing by sending a search to LRCLIB (lrclib.net), a free community lyrics database. The search includes the track title and, when known, its album and artist, and the response is matched against the track length. This applies to every track you play, including tracks imported from your own files. Requests carry a vgmu user agent and ordinary network information such as an IP address and timestamp. Lyrics found are kept in memory only while vgmu is open and are not saved. Turning Find lyrics off stops every request to LRCLIB. LRCLIB’s own terms and privacy practices apply to that processing.
+vgmu looks up lyrics for each track as it starts playing by sending a search to LRCLIB (lrclib.net), a free community lyrics database. The search includes the track title and, when known, its album and artist, and the response is matched against the track length. This applies to every track you play, including tracks imported from your own files. Requests carry a vgmu user agent and ordinary network information such as an IP address and timestamp. Lyrics found are kept in memory only while vgmu is open and are not saved. LRCLIB’s own terms and privacy practices apply to that processing.
 
 Game Artwork validates and stores your own optional iiDB or SteamGridDB key. A gallery lookup sends a game name derived from the album title, or a name you type, directly to the selected provider. Image requests go to its asset host without the key. Local Library and Wi-Fi rip-set imports can ask iiDB for missing covers. Game rips catalog downloads use manual lookup. Remove key deletes that provider’s key on this device. SteamGridDB handles requests under its [privacy policy](https://www.steamgriddb.com/privacy).
 

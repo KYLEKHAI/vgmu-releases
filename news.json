@@ -1,6 +1,14 @@
 {
   "messages": [
     {
+      "id": "v2-1-2-release",
+      "title": "vgmu 2.1.2: Smarter search and cover re-crops",
+      "body": "Search ignores accents and symbols, symbol-named albums open, and tapping a custom cover crops again from the whole photo.",
+      "url": "https://github.com/KYLEKHAI/vgmu-releases/releases/tag/v2.1.2",
+      "date": "2026-12-08",
+      "dismissible": false
+    },
+    {
       "id": "v2-1-1-release",
       "title": "vgmu 2.1.1: YouTube import and Sound Lab fixes",
       "body": "YouTube M4A imports no longer play silence, Sound Lab no longer crashes past a track's end, and main catalog search works again.",
